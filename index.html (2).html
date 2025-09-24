@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LunchVolt | Hot, Healthy Meals Anywhere</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .shadow-soft {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+        }
+        .btn-orange {
+            background-color: #FF6F00;
+            transition: all 0.3s ease;
+        }
+        .btn-orange:hover {
+            background-color: #e66500;
+            transform: translateY(-2px);
+        }
+        .border-green {
+            border-color: #28A745;
+        }
+        .text-green {
+            color: #28A745;
+        }
+        .bg-green {
+            background-color: #28A745;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center">
+                <i data-feather="battery-charging" class="text-green mr-2"></i>
+                <span class="font-bold text-xl text-gray-800">LunchVolt</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-600 hover:text-green">Features</a>
+                <a href="#" class="text-gray-600 hover:text-green">About</a>
+                <a href="#" class="text-gray-600 hover:text-green">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-6 py-16 md:py-24">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 leading-tight mb-4">Hot, Healthy Meals. <span class="text-green">Anywhere.</span></h1>
+                <p class="text-lg text-gray-600 mb-8">Get our free eBook with 20+ hacks and recipes for smarter, portable lunches using electric lunchboxes.</p>
+                <form class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Enter your email" class="px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green focus:border-transparent flex-grow text-sm">
+                    <button class="btn-orange text-white font-semibold px-8 py-4 rounded-lg shadow-soft">Send Me My Free eBook</button>
+                </form>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <div class="relative">
+                    <img src="http://static.photos/food/640x360/1" alt="LunchVolt electric lunchbox" class="rounded-xl shadow-soft w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-soft w-48">
+                        <img src="http://static.photos/minimal/200x200/1" alt="eBook cover" class="rounded-lg border-2 border-green">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Section -->
+    <section class="bg-gray-50 py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">What's Inside the eBook</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Practical solutions to make your lunch routine easier and healthier</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-soft" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-green bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="book-open" class="text-green"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-3">Quick Recipes</h3>
+                    <p class="text-gray-600">Designed specifically for electric lunchboxes to maximize flavor and nutrition.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-soft" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-green bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="heart" class="text-green"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-3">Healthy Foods</h3>
+                    <p class="text-gray-600">Curated selection of meals that provide lasting energy throughout your day.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-soft" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-green bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="clock" class="text-green"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-3">Meal-Prep Strategies</h3>
+                    <p class="text-gray-600">Time-saving techniques for busy professionals, students, and travelers.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-soft" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-12 h-12 bg-green bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="zap" class="text-green"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-3">Kitchen Hacks</h3>
+                    <p class="text-gray-600">Innovative ways to save time and effort in your daily meal preparation.</p>
+                </div>
+            </div>
+            <div class="mt-16 grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="http://static.photos/food/640x360/2" alt="Healthy meal in LunchVolt" class="rounded-xl shadow-soft w-full">
+                </div>
+                <div data-aos="fade-left">
+                    <img src="http://static.photos/food/640x360/3" alt="LunchVolt in use" class="rounded-xl shadow-soft w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container mx-auto px-6 py-16 md:py-24">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0" data-aos="fade-right">
+                <img src="http://static.photos/technology/640x360/1" alt="LunchVolt lunchbox" class="rounded-xl shadow-soft w-full">
+            </div>
+            <div class="md:w-1/2 md:pl-16" data-aos="fade-left">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">About LunchVolt</h2>
+                <p class="text-lg text-gray-600 mb-6">At LunchVolt, we help busy people enjoy hot, fresh meals anywhere with our innovative electric lunchboxes.</p>
+                <p class="text-gray-600 mb-8">Our mission is to revolutionize the way people think about portable meals by combining convenience with health and sustainability.</p>
+                <div class="flex items-center space-x-4">
+                    <div class="flex -space-x-2">
+                        <img src="http://static.photos/people/200x200/1" class="w-10 h-10 rounded-full border-2 border-white" alt="Customer">
+                        <img src="http://static.photos/people/200x200/2" class="w-10 h-10 rounded-full border-2 border-white" alt="Customer">
+                        <img src="http://static.photos/people/200x200/3" class="w-10 h-10 rounded-full border-2 border-white" alt="Customer">
+                    </div>
+                    <div>
+                        <p class="text-sm font-medium text-gray-800">Trusted by thousands of professionals, students, and travelers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="bg-green text-white py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <i data-feather="quote" class="w-12 h-12 mx-auto mb-6 opacity-25"></i>
+                <p class="text-xl md:text-2xl mb-8">"The LunchVolt has completely changed my workday. No more soggy sandwiches or cold leftovers - I enjoy restaurant-quality meals at my desk every day. The recipes in their eBook helped me maximize my lunchbox's potential!"</p>
+                <div class="flex items-center justify-center space-x-4">
+                    <img src="http://static.photos/people/200x200/4" alt="Sarah J." class="w-12 h-12 rounded-full">
+                    <div class="text-left">
+                        <p class="font-bold">Sarah J.</p>
+                        <p class="text-sm opacity-80">Marketing Director, Chicago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="relative py-16 md:py-24">
+        <div class="absolute inset-0 bg-gray-50 z-0"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="bg-white rounded-2xl shadow-soft p-8 md:p-12 max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-2/3 mb-8 md:mb-0 md:pr-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">Transform your lunch routine today</h2>
+                        <p class="text-gray-600 mb-6">Enter your email to get instant access to your free eBook packed with recipes and hacks for better portable meals.</p>
+                        <form class="flex flex-col sm:flex-row gap-4">
+                            <input type="email" placeholder="Enter your email" class="px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green focus:border-transparent flex-grow text-sm">
+                            <button class="btn-orange text-white font-semibold px-8 py-4 rounded-lg shadow-soft">Get My Free eBook</button>
+                        </form>
+                    </div>
+                    <div class="md:w-1/3">
+                        <img src="http://static.photos/food/200x200/1" alt="eBook preview" class="rounded-lg border-2 border-green w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-6 md:mb-0">
+                    <i data-feather="battery-charging" class="text-green mr-2"></i>
+                    <span class="font-bold text-xl">LunchVolt</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-green transition"><i data-feather="facebook"></i></a>
+                    <a href="#" class="hover:text-green transition"><i data-feather="instagram"></i></a>
+                    <a href="#" class="hover:text-green transition"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between">
+                <div class="text-sm text-gray-400 mb-6 md:mb-0">
+                    © 2023 LunchVolt. All rights reserved.
+                </div>
+                <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-8 text-sm">
+                    <a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Simple form submission handler
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('input[type="email"]').value;
+                if(email) {
+                    alert('Thank you! Your free eBook will be sent to ' + email);
+                    this.querySelector('input[type="email"]').value = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
